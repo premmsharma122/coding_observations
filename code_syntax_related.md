@@ -1,4 +1,4 @@
-### How we can apply a loop on TreeNode/ListNode.      
+### How we can apply a loop on TreeNode/ListNode.  
     
 ```java 
 public void pushAll(TreeNode root) {
